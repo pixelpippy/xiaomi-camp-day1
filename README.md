@@ -157,4 +157,3 @@ node mock_server.py                     # 启动后测试 curl
 - `rag-assistant/` 是教师参考实现，学生版本是 S5 空签名 → S7 补全的渐进过程
 - `s2/task_manager.py` 的分发版本是**含 Bug 的原始版本**（注释中的修复代码不应取消注释）
 - 模板文件使用 `[填写]` 占位符，可直接分发
-- course-faq.md 是 S3/S6/S7 的共用数据源，修改时注意保持 [faq-XX] 编号一致性
